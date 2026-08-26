@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOTHA 🖤</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      background: #000;
+      font-family: Arial, "Noto Sans Bengali", sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      z-index: 2;
+    }
+
+    h1 {
+      color: white;
+      font-size: clamp(32px, 9vw, 70px);
+      line-height: 1.15;
+      margin: 0;
+      font-weight: 900;
+      text-shadow:
+        0 0 10px #ff1744,
+        0 0 25px #ff1744,
+        0 0 45px #ff1744;
+      animation: pulse 1.3s infinite;
+    }
+
+    .bangla {
+      color: white;
+      font-size: clamp(22px, 6vw, 38px);
+      font-weight: bold;
+      margin-top: 28px;
+      text-shadow:
+        0 0 8px #ff1744,
+        0 0 18px #ff1744;
+    }
+
+    .heart {
+      font-size: 80px;
+      margin-top: 20px;
+      filter: drop-shadow(0 0 20px #ff1744);
+      animation: beat 1s infinite;
+    }
+
+    .writer {
+      color: #aaa;
+      font-size: 17px;
+      margin-top: 25px;
+      letter-spacing: 2px;
+      font-style: italic;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -60px;
+      font-size: 25px;
+      animation: float 7s linear infinite;
+      opacity: 0.9;
+    }
+
+    .h1 { left: 10%; animation-delay: 0s; }
+    .h2 { left: 30%; animation-delay: 2s; }
+    .h3 { left: 55%; animation-delay: 4s; }
+    .h4 { left: 80%; animation-delay: 1s; }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes beat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.25);
+      }
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="floating-heart h1">❤️</div>
+  <div class="floating-heart h2">🖤</div>
+  <div class="floating-heart h3">❤️</div>
+  <div class="floating-heart h4">💕</div>
+
+  <div class="container">
+
+    <h1>
+      KOTHA<br>
+      LOVEEEEEE UUUUUU 😘🫶
+    </h1>
+
+    <div class="bangla">
+      আমি তোমাকে অনেক ভালোবাসি কথা 🥹❤️
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <div class="writer">
+      Writing by Maruf ✍️
+    </div>
+
+  </div>
+
+</body>
+  </html>
